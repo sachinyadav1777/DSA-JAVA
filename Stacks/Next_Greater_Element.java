@@ -14,7 +14,7 @@ public class Next_Greater_Element {
                 nextGreater[i] = -1;
             }
             else {
-                nextGreater[i] = s.peek();
+                nextGreater[i] = arr[s.peek()];
             }
             s.push(i);
         }
